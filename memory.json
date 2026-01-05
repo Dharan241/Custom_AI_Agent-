@@ -1,0 +1,98 @@
+[
+  {
+    "test": "ok"
+  },
+  {
+    "user": "hello",
+    "agent": "LLM working: \nYou are an AI agent.\nAvailable tools:\n1. calculator(expression)\n2. get_time()\n\nMemory: [{'test': 'ok'}]\n\nUser: hello\n\nDecide what to do.\nIf tool needed, respond as:\nTOOL:tool_name:argument\nElse respond normally.\n"
+  },
+  {
+    "user": "hello",
+    "agent": "20:48:01"
+  },
+  {
+    "user": "hi",
+    "agent": "20:48:04"
+  },
+  {
+    "user": "hello",
+    "agent": "20:50:14"
+  },
+  {
+    "user": "hi",
+    "agent": "20:50:17"
+  },
+  {
+    "user": "hello",
+    "agent": "20:51:48"
+  },
+  {
+    "user": "hello",
+    "agent": "20:53:15"
+  },
+  {
+    "user": "hello",
+    "agent": "Hello! I am your AI agent. How can I help you?"
+  },
+  {
+    "user": "hi",
+    "agent": "Hello! I am your AI agent. How can I help you?"
+  },
+  {
+    "user": "what is the time?",
+    "agent": "20:54:37"
+  },
+  {
+    "user": "calculate 6*7",
+    "agent": "42"
+  },
+  {
+    "user": "hello",
+    "agent": "Hello! I am your hybrid AI agent. How can I help you?"
+  },
+  {
+    "user": "time",
+    "agent": "23:19:58"
+  },
+  {
+    "user": "tell one",
+    "agent": "Hello! I am your hybrid AI agent. How can I help you?"
+  },
+  {
+    "user": "say one",
+    "agent": "Hello! I am your hybrid AI agent. How can I help you?"
+  },
+  {
+    "user": "i am a final year studentt=",
+    "agent": "Hello! I am your hybrid AI agent. How can I help you?"
+  },
+  {
+    "type": "fact",
+    "key": "about_user",
+    "value": "i am a final year student"
+  },
+  {
+    "user": "what is time",
+    "agent": "23:26:10"
+  },
+  {
+    "user": "calculate 6*7",
+    "agent": "42"
+  },
+  {
+    "user": "what is artificial intelligence",
+    "agent": "I understand. Please tell me more."
+  },
+  {
+    "user": "im asking you something",
+    "agent": "I understand. Please tell me more."
+  },
+  {
+    "user": "what is artificial intelligence",
+    "agent": "I understand. Please tell me more."
+  },
+  {
+    "user": "what is artifical intelligence",
+    "agent": "I understand. Please tell me more."
+  }
+]
